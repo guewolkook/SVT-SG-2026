@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Video</title>
+</head>
+<body style="margin:0; background:black;">
+
+<video width="100%" controls>
+  <source src="video.mkv" type="video/mkv">
+
+  <track 
+    src="subtitles.vtt" 
+    kind="subtitles" 
+    srclang="en" 
+    label="English" 
+    default>
+
+</video>
+
+</body>
+</html>
